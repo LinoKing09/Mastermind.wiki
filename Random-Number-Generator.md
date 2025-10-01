@@ -1,0 +1,1 @@
+In order to provide infinite gaming fun it is important to generate as random as possible.
